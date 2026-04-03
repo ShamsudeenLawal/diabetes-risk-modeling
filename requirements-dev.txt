@@ -1,0 +1,6 @@
+seaborn
+matplotlib
+scikit-learn==1.6.0
+pandas==2.2.3
+streamlit
+streamlit-option-menu
